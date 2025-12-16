@@ -4,6 +4,9 @@ import java.util.Map;
 
 public class CosineSimilarity {
 
+
+    
+
     public static double compute(Map<String, Integer> map1, Map<String, Integer> map2) {
 
         double dot = 0.0;
