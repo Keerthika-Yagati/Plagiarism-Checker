@@ -1,0 +1,3 @@
+The history of computers began with mechanical calculating devices. 
+Over time, technology evolved into electronic systems capable of 
+processing billions of operations every second.
